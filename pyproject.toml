@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "amazon-reviews-classification"
+version = "0.1.0"
+description = "Portfolio-ready Amazon reviews sentiment classifier with CLI and HTTP server"
+authors = [{name = "Your Name"}]
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+train-amazon-reviews = "scripts.train_model:main"
+predict-amazon-reviews = "scripts.predict:main"
+run-amazon-reviews-server = "server:main"
